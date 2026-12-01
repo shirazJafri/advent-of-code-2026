@@ -1,0 +1,14 @@
+# Puzzle inputs are personal - Advent of Code asks that they not be shared publicly
+days/*/input.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
