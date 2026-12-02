@@ -31,4 +31,4 @@ Put your own input in `days/dayNN/input.txt` to run a solution.
 | Day | Title      | Part 1 | Part 2 |
 |----:|------------|:------:|:------:|
 |   1 | Dusty Shed |   ⭐   |   ⭐   |
-|   2 | Fulminating Farmland |   ⭐   |      |
+|   2 | Fulminating Farmland |   ⭐   |   ⭐   |

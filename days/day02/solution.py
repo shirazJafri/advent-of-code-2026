@@ -31,4 +31,27 @@ def part1(data) -> int:
 
 
 def part2(data) -> int:
-    return 0
+    program = list(data[0])
+    repeating_pattern = "roygbv"
+    waypoints = repeating_pattern * len(program) * len(repeating_pattern)
+
+    distance = 0
+    pos = 0
+    while pos < len(waypoints) and program:
+        waypoint = waypoints[pos]
+        max_distance = 0
+        if waypoint in program:
+            initial_pos = pos
+            pos = waypoints.find(waypoint, initial_pos + 1)
+            max_distance = pos - initial_pos
+            program.remove(waypoint)
+        else:
+            instruction_set = set(program)
+            initial_pos = pos
+            for instr in instruction_set:
+                pos = max(pos, waypoints.find(instr, initial_pos))
+                max_distance = max(max_distance, pos - initial_pos)
+            program.remove(waypoints[pos])
+        distance += max_distance
+
+    return distance
