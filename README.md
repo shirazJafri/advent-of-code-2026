@@ -32,3 +32,4 @@ Put your own input in `days/dayNN/input.txt` to run a solution.
 |----:|------------|:------:|:------:|
 |   1 | Dusty Shed |   ⭐   |   ⭐   |
 |   2 | Fulminating Farmland |   ⭐   |   ⭐   |
+|   3 | Foggy Forest |   ⭐   |      |
